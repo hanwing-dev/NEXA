@@ -1,0 +1,106 @@
+﻿{
+  "SchemaVersion": 4,
+  "Trigger": "XButton1",
+  "Theme": "dark",
+  "DeadZone": 50,
+  "OuterRadius": 210,
+  "TapMilliseconds": 180,
+  "TapDistance": 6,
+  "BlockFullscreen": true,
+  "Disabled": [],
+  "Apps": [
+    {
+      "Name": "Explorer",
+      "Path": "explorer.exe",
+      "Arguments": "",
+      "ActionType": "launch",
+      "IconId": "auto"
+    },
+    {
+      "Name": "Notepad",
+      "Path": "notepad.exe",
+      "Arguments": "",
+      "ActionType": "launch",
+      "IconId": "auto"
+    },
+    {
+      "Name": "Calculator",
+      "Path": "calc.exe",
+      "Arguments": "",
+      "ActionType": "launch",
+      "IconId": "auto"
+    },
+    {
+      "Name": "Terminal",
+      "Path": "cmd.exe",
+      "Arguments": "",
+      "ActionType": "launch",
+      "IconId": "auto"
+    },
+    {
+      "Name": "Paint",
+      "Path": "mspaint.exe",
+      "Arguments": "",
+      "ActionType": "launch",
+      "IconId": "auto"
+    },
+    {
+      "Name": "Settings",
+      "Path": "ms-settings:",
+      "Arguments": "",
+      "ActionType": "launch",
+      "IconId": "auto"
+    },
+    {
+      "Name": "Task Manager",
+      "Path": "taskmgr.exe",
+      "Arguments": "",
+      "ActionType": "launch",
+      "IconId": "auto"
+    },
+    {
+      "Name": "Control Panel",
+      "Path": "control.exe",
+      "Arguments": "",
+      "ActionType": "launch",
+      "IconId": "auto"
+    }
+  ],
+  "FollowSystemTheme": true,
+  "FrostedGlass": true,
+  "Animations": true,
+  "Contexts": {
+    "Enabled": true,
+    "MemoryEnabled": true,
+    "Pinned": {},
+    "Outer": {
+      "image": [
+        "convert",
+        "copy",
+        "edit"
+      ],
+      "text": [
+        "copy",
+        "search",
+        "clean"
+      ],
+      "folder": [
+        "search",
+        "compress",
+        "organize"
+      ]
+    }
+  },
+  "Interaction": {
+    "LongHoldMore": false,
+    "FixedDirections": false,
+    "HoldMilliseconds": 650
+  },
+  "ShowCenterText": true,
+  "ExtensionMenu": {
+    "Enabled": true,
+    "DwellMilliseconds": 500
+  },
+  "AutoGameMode": true,
+  "IconPackRevision": ""
+}

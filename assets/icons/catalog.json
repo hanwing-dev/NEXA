@@ -1,0 +1,2309 @@
+[
+  {
+    "Id": "device-hub",
+    "Name": "Device Hub",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/device-hub-2026-10-05/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/device-hub-2026-10-05/1024.png",
+    "Aliases": [
+      "device-hub",
+      "Device Hub"
+    ],
+    "NameZh": "Device Hub",
+    "Sha256": "1a9b3121a260d0896ad086be3c9b42a721908f26307d340a16243a84160dd042",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "xcode",
+    "Name": "Xcode",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/xcode-2026-10-05/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/xcode-2026-10-05/1024.png",
+    "Aliases": [
+      "xcode",
+      "Xcode"
+    ],
+    "NameZh": "Xcode",
+    "Sha256": "b3e01d82eaf3338d63fdf80d04e34b026452b4623b7f20f99975009c58c8143f",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "accessibility-inspector",
+    "Name": "Accessibility Inspector",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/accessibility-inspector-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/accessibility-inspector-2026-09-23/1024.png",
+    "Aliases": [
+      "accessibility-inspector",
+      "Accessibility Inspector"
+    ],
+    "NameZh": "Accessibility Inspector",
+    "Sha256": "bf24e88a1038d67c0814261655c755e14c501696d1f1294e5fa064e6ca4db2bb",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "activity-monitor",
+    "Name": "Activity Monitor",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/activity-monitor-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/activity-monitor-2026-09-23/1024.png",
+    "Aliases": [
+      "activity-monitor",
+      "Activity Monitor",
+      "活动监视器",
+      "taskmgr",
+      "taskmanager",
+      "任务管理器"
+    ],
+    "NameZh": "活动监视器",
+    "Sha256": "d214fe9dc34f8a7e1f6de8be702b0a554ebe908808b7396b0fb349baec80d93f",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "airport-utility",
+    "Name": "AirPort Utility",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/airport-utility-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/airport-utility-2026-09-23/1024.png",
+    "Aliases": [
+      "airport-utility",
+      "AirPort Utility",
+      "AirPort 实用工具"
+    ],
+    "NameZh": "AirPort 实用工具",
+    "Sha256": "41117771a3c7027b49fc2b5d423d49c055f932badd1f01be8cbacb3b1a038606",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "app-store",
+    "Name": "App Store",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/app-store-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/app-store-2026-09-23/1024.png",
+    "Aliases": [
+      "app-store",
+      "App Store"
+    ],
+    "NameZh": "App Store",
+    "Sha256": "99815ccbbf21423dc8fb4bc42ae256a9ddc2647d42fea7bde6b4fd3456ba85cc",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "archive-utility",
+    "Name": "Archive Utility",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/archive-utility-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/archive-utility-2026-09-23/1024.png",
+    "Aliases": [
+      "archive-utility",
+      "Archive Utility",
+      "归档实用工具"
+    ],
+    "NameZh": "归档实用工具",
+    "Sha256": "42159657aa46735f14650ff8716fcad5dbdd04121e775124d28f6f2c8d3f9f8c",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "audio-midi-setup",
+    "Name": "Audio Midi Setup",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/audio-midi-setup-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/audio-midi-setup-2026-09-23/1024.png",
+    "Aliases": [
+      "audio-midi-setup",
+      "Audio Midi Setup",
+      "音频 MIDI 设置"
+    ],
+    "NameZh": "音频 MIDI 设置",
+    "Sha256": "099d9750aa95cc2049f676b380acfe3d77ce031546b39ed8b3822740b3d2dd28",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "automator",
+    "Name": "Automator",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/automator-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/automator-2026-09-23/1024.png",
+    "Aliases": [
+      "automator",
+      "Automator",
+      "自动操作"
+    ],
+    "NameZh": "自动操作",
+    "Sha256": "a6bf062bc71ec9c30846a62410ead050a7e874e21406cf3954c096f37de16554",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "bluetooth-file-exchange",
+    "Name": "Bluetooth File Exchange",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/bluetooth-file-exchange-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/bluetooth-file-exchange-2026-09-23/1024.png",
+    "Aliases": [
+      "bluetooth-file-exchange",
+      "Bluetooth File Exchange",
+      "蓝牙文件交换"
+    ],
+    "NameZh": "蓝牙文件交换",
+    "Sha256": "0a0f3edcd644c949ed0c58cf0381297bed36cd742e0b34d036be3df90cb3b074",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "books",
+    "Name": "Books",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/books-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/books-2026-09-23/1024.png",
+    "Aliases": [
+      "books",
+      "Books",
+      "图书"
+    ],
+    "NameZh": "图书",
+    "Sha256": "74926592726e6bf69662692a9a3551f189abcef66188b0abd119f2ffdeb5932b",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "calculator",
+    "Name": "Calculator",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/calculator-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/calculator-2026-09-23/1024.png",
+    "Aliases": [
+      "calculator",
+      "Calculator",
+      "计算器",
+      "calc",
+      "calculatorapp"
+    ],
+    "NameZh": "计算器",
+    "Sha256": "81748d81ba45258b60a2c41d46fcfc2a9321d741b669bd8961d456d5c5a55955",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "calendar",
+    "Name": "Calendar",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/calendar-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/calendar-2026-09-23/1024.png",
+    "Aliases": [
+      "calendar",
+      "Calendar",
+      "日历"
+    ],
+    "NameZh": "日历",
+    "Sha256": "a0e9f9f44e9a67f47a32eff2d7c13622e847a96ef881405d01e250b7722eb1eb",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "chess",
+    "Name": "Chess",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/chess-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/chess-2026-09-23/1024.png",
+    "Aliases": [
+      "chess",
+      "Chess",
+      "国际象棋"
+    ],
+    "NameZh": "国际象棋",
+    "Sha256": "2b006f688be0bc1bcee96af7e7b7c5e39f15f48a7dddb1d914e2d74f1e672a15",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "clock",
+    "Name": "Clock",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/clock-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/clock-2026-09-23/1024.png",
+    "Aliases": [
+      "clock",
+      "Clock",
+      "时钟"
+    ],
+    "NameZh": "时钟",
+    "Sha256": "d890fd7144ec3e7bd4f588a03e0801785e452b4c3c4868816af1a89206c71b71",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "colorsync-utility",
+    "Name": "ColorSync Utility",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/colorsync-utility-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/colorsync-utility-2026-09-23/1024.png",
+    "Aliases": [
+      "colorsync-utility",
+      "ColorSync Utility",
+      "色彩同步实用工具"
+    ],
+    "NameZh": "色彩同步实用工具",
+    "Sha256": "cbd025bc67ae83b6ce53f960075e8c7977b91ed4e622c0a1c2bea8ea066be833",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "console",
+    "Name": "Console",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/console-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/console-2026-09-23/1024.png",
+    "Aliases": [
+      "console",
+      "Console",
+      "控制台"
+    ],
+    "NameZh": "控制台",
+    "Sha256": "6f8aac05430d282c99155eaee55e8a291df4dd58098e0e3ea713ebd004c15787",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "contacts",
+    "Name": "Contacts",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/contacts-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/contacts-2026-09-23/1024.png",
+    "Aliases": [
+      "contacts",
+      "Contacts",
+      "通讯录"
+    ],
+    "NameZh": "通讯录",
+    "Sha256": "1426da5157367817982bf81e8f4bed600e83dc54a05f8d12c072e50079d243b9",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "create-ml",
+    "Name": "Create ML",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/create-ml-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/create-ml-2026-09-23/1024.png",
+    "Aliases": [
+      "create-ml",
+      "Create ML"
+    ],
+    "NameZh": "Create ML",
+    "Sha256": "a25f3e03fa7e330c5d442b05c268d7fc8c80502bef3c4836c7b2160358e325d2",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "dictionary",
+    "Name": "Dictionary",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/dictionary-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/dictionary-2026-09-23/1024.png",
+    "Aliases": [
+      "dictionary",
+      "Dictionary",
+      "词典"
+    ],
+    "NameZh": "词典",
+    "Sha256": "df8595dbfbcea1c396ec714bafb735dd08c9e9207f75bca92da159e2aadfbbfb",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "digital-color-meter",
+    "Name": "Digital Color Meter",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/digital-color-meter-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/digital-color-meter-2026-09-23/1024.png",
+    "Aliases": [
+      "digital-color-meter",
+      "Digital Color Meter",
+      "数码测色计"
+    ],
+    "NameZh": "数码测色计",
+    "Sha256": "a32e798a7eca57ca949bdaaac941136d0cb061ba723c81a76cabf31a8f87de61",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "directory-utility",
+    "Name": "Directory Utility",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/directory-utility-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/directory-utility-2026-09-23/1024.png",
+    "Aliases": [
+      "directory-utility",
+      "Directory Utility",
+      "目录实用工具"
+    ],
+    "NameZh": "目录实用工具",
+    "Sha256": "a6f2ed330d9cce1b1b6423f3819d4f9a6e395ae10b5b4f426c929a6ace98f1dd",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "disk-utility",
+    "Name": "Disk Utility",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/disk-utility-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/disk-utility-2026-09-23/1024.png",
+    "Aliases": [
+      "disk-utility",
+      "Disk Utility",
+      "磁盘工具"
+    ],
+    "NameZh": "磁盘工具",
+    "Sha256": "afa7e470c500957ada2808e8980b47fa7fe89174ecb631fbc4c5a041c58ab1f3",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "dvd-player",
+    "Name": "DVD Player",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/dvd-player-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/dvd-player-2026-09-23/1024.png",
+    "Aliases": [
+      "dvd-player",
+      "DVD Player",
+      "DVD 播放器"
+    ],
+    "NameZh": "DVD 播放器",
+    "Sha256": "ac9908fe9d16782401a5772447c79fa91d234687b631477384c9c122827ca27b",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "facetime",
+    "Name": "FaceTime",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/facetime-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/facetime-2026-09-23/1024.png",
+    "Aliases": [
+      "facetime",
+      "FaceTime",
+      "FaceTime 通话"
+    ],
+    "NameZh": "FaceTime 通话",
+    "Sha256": "6020839ae106e1b06024e9c1507ddb60dc5ed1618a1c064dd2107ea04d3437cf",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "filemerge",
+    "Name": "FileMerge",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/filemerge-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/filemerge-2026-09-23/1024.png",
+    "Aliases": [
+      "filemerge",
+      "FileMerge"
+    ],
+    "NameZh": "FileMerge",
+    "Sha256": "8b5f32900ada466092b6b746f28fd2dc47e9ada85ee7ac3d8efac44e09437532",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "find-my",
+    "Name": "Find My",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/find-my-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/find-my-2026-09-23/1024.png",
+    "Aliases": [
+      "find-my",
+      "Find My",
+      "查找"
+    ],
+    "NameZh": "查找",
+    "Sha256": "e5d209b3ce417e7a1b7d997dd706dd50b26cc516cf3c451e69056cffa751fbc2",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "finder",
+    "Name": "Finder",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/finder-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/finder-2026-09-23/1024.png",
+    "Aliases": [
+      "finder",
+      "Finder",
+      "访达",
+      "explorer",
+      "资源管理器",
+      "文件资源管理器"
+    ],
+    "NameZh": "访达",
+    "Sha256": "1c0911cfbfc9c72581338ffae78c7eefa2bc2e7b89260cda903d40a1e818119e",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "font-book",
+    "Name": "Font Book",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/font-book-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/font-book-2026-09-23/1024.png",
+    "Aliases": [
+      "font-book",
+      "Font Book",
+      "字体册"
+    ],
+    "NameZh": "字体册",
+    "Sha256": "39d94cd986ce857ad32b84b029bac776e97f330b91b44e91fbb329e54dbf8bcf",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "freeform",
+    "Name": "Freeform",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/freeform-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/freeform-2026-09-23/1024.png",
+    "Aliases": [
+      "freeform",
+      "Freeform",
+      "无边记"
+    ],
+    "NameZh": "无边记",
+    "Sha256": "2aea604c33fcfb7b718fca3a30f260975eb4ba55c20ec5e0aaf05e3244508c7e",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "game-center",
+    "Name": "Game Center",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/game-center-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/game-center-2026-09-23/1024.png",
+    "Aliases": [
+      "game-center",
+      "Game Center",
+      "游戏中心"
+    ],
+    "NameZh": "游戏中心",
+    "Sha256": "66288e1153154b91a8fcdddc9cfc74e7fb839769a8548d64f1a327f326745f45",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "games",
+    "Name": "Games",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/games-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/games-2026-09-23/1024.png",
+    "Aliases": [
+      "games",
+      "Games",
+      "游戏"
+    ],
+    "NameZh": "游戏",
+    "Sha256": "7b11d72e50b1b57b996ef4ba411683c07fb5d98281ff6662b4c63168c3e7c039",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "grapher",
+    "Name": "Grapher",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/grapher-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/grapher-2026-09-23/1024.png",
+    "Aliases": [
+      "grapher",
+      "Grapher",
+      "图形计算器"
+    ],
+    "NameZh": "图形计算器",
+    "Sha256": "ad5d27d138df86b37fd76035eeb5e3c98f28da35ecbe6c6105cb18eede95e490",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "home",
+    "Name": "Home",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/home-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/home-2026-09-23/1024.png",
+    "Aliases": [
+      "home",
+      "Home",
+      "家庭"
+    ],
+    "NameZh": "家庭",
+    "Sha256": "25ac85e55734025509a6a82f6743b7f218c236ca1238374fc3574801e96c82c8",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "icon-composer",
+    "Name": "Icon Composer",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/icon-composer-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/icon-composer-2026-09-23/1024.png",
+    "Aliases": [
+      "icon-composer",
+      "Icon Composer"
+    ],
+    "NameZh": "Icon Composer",
+    "Sha256": "1d2f4be6efd20792dd1512aa4a5187f3a80989962d739a4e77585ed6b7b4ff2c",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "image-capture",
+    "Name": "Image Capture",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/image-capture-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/image-capture-2026-09-23/1024.png",
+    "Aliases": [
+      "image-capture",
+      "Image Capture",
+      "图像捕捉"
+    ],
+    "NameZh": "图像捕捉",
+    "Sha256": "f6ceac2b485f744b6994f0973479aeba4a461b0624edbf0c6587d5321598f21a",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "image-playground",
+    "Name": "Image Playground",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/image-playground-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/image-playground-2026-09-23/1024.png",
+    "Aliases": [
+      "image-playground",
+      "Image Playground",
+      "图乐园"
+    ],
+    "NameZh": "图乐园",
+    "Sha256": "b1ef217e4035b286fa79476e23d0afaa3f31f6b873bcc60dadaffdd67c313297",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "instruments",
+    "Name": "Instruments",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/instruments-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/instruments-2026-09-23/1024.png",
+    "Aliases": [
+      "instruments",
+      "Instruments"
+    ],
+    "NameZh": "Instruments",
+    "Sha256": "a83bc732f740d6d9f0e9c78e8ddec7e8451b4a9d8f87072e40f7cf8ac81068b4",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "ios-app-installer",
+    "Name": "iOS App Installer",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/ios-app-installer-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/ios-app-installer-2026-09-23/1024.png",
+    "Aliases": [
+      "ios-app-installer",
+      "iOS App Installer"
+    ],
+    "NameZh": "iOS App Installer",
+    "Sha256": "2f492ceb130bdc55de245f190f885c9d2d7bb86d6ef9a6eb2023e2672322d7f0",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "journal",
+    "Name": "Journal",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/journal-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/journal-2026-09-23/1024.png",
+    "Aliases": [
+      "journal",
+      "Journal",
+      "手记"
+    ],
+    "NameZh": "手记",
+    "Sha256": "e8c8d6fccee4847f84cf8ec6e3432d4c266c0478b770604b69b61f4a03aa4920",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "keychain-access",
+    "Name": "Keychain Access",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/keychain-access-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/keychain-access-2026-09-23/1024.png",
+    "Aliases": [
+      "keychain-access",
+      "Keychain Access",
+      "钥匙串访问"
+    ],
+    "NameZh": "钥匙串访问",
+    "Sha256": "20fd0f562d5b1566217c826b7174b2d083045c7d250f6d388b670d22fdfd1bae",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "magnifier",
+    "Name": "Magnifier",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/magnifier-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/magnifier-2026-09-23/1024.png",
+    "Aliases": [
+      "magnifier",
+      "Magnifier",
+      "放大器"
+    ],
+    "NameZh": "放大器",
+    "Sha256": "81f84d5c46e6ef5a8e2fb4b3022b59d96389d6441974aabb367fadb2b6d7226b",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "mail",
+    "Name": "Mail",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/mail-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/mail-2026-09-23/1024.png",
+    "Aliases": [
+      "mail",
+      "Mail",
+      "邮件"
+    ],
+    "NameZh": "邮件",
+    "Sha256": "a8cf3e52328808acb4b3b4e713b1532ec93db65cc2752a64085d6ca9d8fb8426",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "maps",
+    "Name": "Maps",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/maps-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/maps-2026-09-23/1024.png",
+    "Aliases": [
+      "maps",
+      "Maps",
+      "地图"
+    ],
+    "NameZh": "地图",
+    "Sha256": "4499e15bf32e4a258f04ab4c91c4c113bd8e9a5bac63b104fed5b34959f021bd",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "messages",
+    "Name": "Messages",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/messages-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/messages-2026-09-23/1024.png",
+    "Aliases": [
+      "messages",
+      "Messages",
+      "信息"
+    ],
+    "NameZh": "信息",
+    "Sha256": "c2785bc983ece7209cdfac36c9b4f79ad910f81a91f2c6fbb86441657e338bb2",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "migration-assistant",
+    "Name": "Migration Assistant",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/migration-assistant-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/migration-assistant-2026-09-23/1024.png",
+    "Aliases": [
+      "migration-assistant",
+      "Migration Assistant",
+      "迁移助理"
+    ],
+    "NameZh": "迁移助理",
+    "Sha256": "b9c64900a97b7d88e235c7757e405d3246a188761f0af9ab757ee72c27d8fbe7",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "music",
+    "Name": "Music",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/music-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/music-2026-09-23/1024.png",
+    "Aliases": [
+      "music",
+      "Music",
+      "音乐"
+    ],
+    "NameZh": "音乐",
+    "Sha256": "6d8d1d2b777f197c7ae17b78b50f28eae7898ac5da4edefdc71716cd1a289526",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "news",
+    "Name": "News",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/news-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/news-2026-09-23/1024.png",
+    "Aliases": [
+      "news",
+      "News",
+      "新闻"
+    ],
+    "NameZh": "新闻",
+    "Sha256": "6bac11db4a7d6e8956c19c84fe85af1ac7550f26314391d7537317995fc4594b",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "notes",
+    "Name": "Notes",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/notes-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/notes-2026-09-23/1024.png",
+    "Aliases": [
+      "notes",
+      "Notes",
+      "备忘录",
+      "notepad"
+    ],
+    "NameZh": "备忘录",
+    "Sha256": "735899591cbf48e4731e8929a40d63c8bbfcf8755f9b6479ec4f9fb8cc484949",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "passwords",
+    "Name": "Passwords",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/passwords-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/passwords-2026-09-23/1024.png",
+    "Aliases": [
+      "passwords",
+      "Passwords",
+      "密码"
+    ],
+    "NameZh": "密码",
+    "Sha256": "8a73064499f70938b7945236acba13708f443c66a39a6748ec40204530eea6e9",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "phone",
+    "Name": "Phone",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/phone-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/phone-2026-09-23/1024.png",
+    "Aliases": [
+      "phone",
+      "Phone",
+      "电话"
+    ],
+    "NameZh": "电话",
+    "Sha256": "2793abe28246860a32985feeb788b2d7ad63485b87883cedba07d516da2dfa1d",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "photo-booth",
+    "Name": "Photo Booth",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/photo-booth-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/photo-booth-2026-09-23/1024.png",
+    "Aliases": [
+      "photo-booth",
+      "Photo Booth",
+      "Photo Booth 拍照"
+    ],
+    "NameZh": "Photo Booth 拍照",
+    "Sha256": "03388382bc70a0a9ee4c3abc0ba75a23e8b094df91e765f4a6f874b293dcaa93",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "photos",
+    "Name": "Photos",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/photos-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/photos-2026-09-23/1024.png",
+    "Aliases": [
+      "photos",
+      "Photos",
+      "照片"
+    ],
+    "NameZh": "照片",
+    "Sha256": "27b445d3ac39f77806006efe6c67a77db7638e53fa31bacee4e1d1ac536b90a7",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "podcasts",
+    "Name": "Podcasts",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/podcasts-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/podcasts-2026-09-23/1024.png",
+    "Aliases": [
+      "podcasts",
+      "Podcasts",
+      "播客"
+    ],
+    "NameZh": "播客",
+    "Sha256": "4f0708821a80436caea5dd5580eaf6e0e644ba7bbc25d7fdb9ebca3a6ea810ae",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "preview",
+    "Name": "Preview",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/preview-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/preview-2026-09-23/1024.png",
+    "Aliases": [
+      "preview",
+      "Preview",
+      "预览",
+      "mspaint",
+      "画图"
+    ],
+    "NameZh": "预览",
+    "Sha256": "9ef3de2ee8989cc8357933098680b54efd910225c8cf46dff4e6cea92e35020c",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "print-center",
+    "Name": "Print Center",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/print-center-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/print-center-2026-09-23/1024.png",
+    "Aliases": [
+      "print-center",
+      "Print Center",
+      "打印中心"
+    ],
+    "NameZh": "打印中心",
+    "Sha256": "bd39f46088804ff61a03215575d9a54eb67316ea935262e712f895a4f39fd26c",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "quicktime-player",
+    "Name": "QuickTime Player",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/quicktime-player-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/quicktime-player-2026-09-23/1024.png",
+    "Aliases": [
+      "quicktime-player",
+      "QuickTime Player",
+      "QuickTime 播放器"
+    ],
+    "NameZh": "QuickTime 播放器",
+    "Sha256": "c098b41b8e63e2b6282897ef3d60a7f1faf551fd4c8a932c9b3392150a0d116a",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "reminders",
+    "Name": "Reminders",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/reminders-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/reminders-2026-09-23/1024.png",
+    "Aliases": [
+      "reminders",
+      "Reminders",
+      "提醒事项"
+    ],
+    "NameZh": "提醒事项",
+    "Sha256": "576fc9b402815d308405ac9cf3610d33adc0c10c757a9aa13ae4cc3c26bd665a",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "safari",
+    "Name": "Safari",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/safari-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/safari-2026-09-23/1024.png",
+    "Aliases": [
+      "safari",
+      "Safari",
+      "Safari 浏览器"
+    ],
+    "NameZh": "Safari 浏览器",
+    "Sha256": "02de769b3a1ae9cc81f7060b833d53e6d27a1012d531a03129d82afeb45f6762",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "screen-sharing",
+    "Name": "Screen Sharing",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/screen-sharing-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/screen-sharing-2026-09-23/1024.png",
+    "Aliases": [
+      "screen-sharing",
+      "Screen Sharing",
+      "屏幕共享"
+    ],
+    "NameZh": "屏幕共享",
+    "Sha256": "0ab0679d00ab456936c3d0fa9667efb8a9460abefee760a9bfa416806172596f",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "screenshot",
+    "Name": "Screenshot",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/screenshot-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/screenshot-2026-09-23/1024.png",
+    "Aliases": [
+      "screenshot",
+      "Screenshot",
+      "截屏"
+    ],
+    "NameZh": "截屏",
+    "Sha256": "d44845e7653359478e439c29da0f3f290b4fdb374a22934b4337c8197fb00747",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "script-editor",
+    "Name": "Script Editor",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/script-editor-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/script-editor-2026-09-23/1024.png",
+    "Aliases": [
+      "script-editor",
+      "Script Editor",
+      "脚本编辑器"
+    ],
+    "NameZh": "脚本编辑器",
+    "Sha256": "c92935b31f5fe8386f1c7fc7ca7b03a5d39a9124e6c5092ed41cf9489965cff2",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "shortcuts",
+    "Name": "Shortcuts",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/shortcuts-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/shortcuts-2026-09-23/1024.png",
+    "Aliases": [
+      "shortcuts",
+      "Shortcuts",
+      "快捷指令",
+      "control",
+      "控制面板"
+    ],
+    "NameZh": "快捷指令",
+    "Sha256": "c124de03b955ad08020431dc030f4778d0d83c97e0e80f93ecc1833627c2cf6d",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "siri",
+    "Name": "Siri",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/siri-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/siri-2026-09-23/1024.png",
+    "Aliases": [
+      "siri",
+      "Siri"
+    ],
+    "NameZh": "Siri",
+    "Sha256": "081c9a27177e470da1c474f2ee0268d0cbba9a4f6bc216d991233b83d028ec1a",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "stickies",
+    "Name": "Stickies",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/stickies-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/stickies-2026-09-23/1024.png",
+    "Aliases": [
+      "stickies",
+      "Stickies",
+      "便笺"
+    ],
+    "NameZh": "便笺",
+    "Sha256": "991cabe96bb7fd9b0f0924d5767890a5c8befe2f322dfb0bed0f5a56d218633f",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "stocks",
+    "Name": "Stocks",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/stocks-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/stocks-2026-09-23/1024.png",
+    "Aliases": [
+      "stocks",
+      "Stocks",
+      "股市"
+    ],
+    "NameZh": "股市",
+    "Sha256": "93ff629884826e28e80a271720d4add4b982c5b9250a3e5dfa2b9f53e0d3d6a2",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "system-information",
+    "Name": "System Information",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/system-information-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/system-information-2026-09-23/1024.png",
+    "Aliases": [
+      "system-information",
+      "System Information",
+      "系统信息"
+    ],
+    "NameZh": "系统信息",
+    "Sha256": "ea74d5c46e31a578905fda38992e0a16f4712acc36cbae4e7e558706e47ac46d",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "system-settings",
+    "Name": "System Settings",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/system-settings-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/system-settings-2026-09-23/1024.png",
+    "Aliases": [
+      "system-settings",
+      "System Settings",
+      "系统设置",
+      "ms-settings:",
+      "systemsettings",
+      "设置"
+    ],
+    "NameZh": "系统设置",
+    "Sha256": "6820190ccdb440df7276f2486d5a94ac847e97a31499a867b166d978ad611664",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "terminal",
+    "Name": "Terminal",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/terminal-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/terminal-2026-09-23/1024.png",
+    "Aliases": [
+      "terminal",
+      "Terminal",
+      "终端",
+      "cmd",
+      "powershell",
+      "pwsh",
+      "windowsterminal",
+      "wt",
+      "命令提示符"
+    ],
+    "NameZh": "终端",
+    "Sha256": "b6f0d37bb79def04b0a967737520565a581ba1f14c7242796b246d1abffbc62b",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "ticket-viewer",
+    "Name": "Ticket Viewer",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/ticket-viewer-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/ticket-viewer-2026-09-23/1024.png",
+    "Aliases": [
+      "ticket-viewer",
+      "Ticket Viewer"
+    ],
+    "NameZh": "Ticket Viewer",
+    "Sha256": "14de79c632e9574e157291fcd06f72763619bfcaaa5bafa45fdaefb670b03640",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "time-machine",
+    "Name": "Time Machine",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/time-machine-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/time-machine-2026-09-23/1024.png",
+    "Aliases": [
+      "time-machine",
+      "Time Machine",
+      "时间机器"
+    ],
+    "NameZh": "时间机器",
+    "Sha256": "9a3b82eb0d7ee0bd4243724e662296e1b0c55949d7e31777479256fd1d5b16d9",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "tips",
+    "Name": "Tips",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/tips-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/tips-2026-09-23/1024.png",
+    "Aliases": [
+      "tips",
+      "Tips",
+      "提示"
+    ],
+    "NameZh": "提示",
+    "Sha256": "794ecde46faaa73eb2bea7f15056c891a30d6857a5f22d3d23c88ff7f909edcc",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "tv",
+    "Name": "TV",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/tv-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/tv-2026-09-23/1024.png",
+    "Aliases": [
+      "tv",
+      "TV",
+      "Apple TV"
+    ],
+    "NameZh": "Apple TV",
+    "Sha256": "ac5937dd14836f7a46e777e49a1e8c441d390145d8942e7d331091c299ae47f6",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "voice-memos",
+    "Name": "Voice Memos",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/voice-memos-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/voice-memos-2026-09-23/1024.png",
+    "Aliases": [
+      "voice-memos",
+      "Voice Memos",
+      "语音备忘录"
+    ],
+    "NameZh": "语音备忘录",
+    "Sha256": "08ab62a16a47c419290f9524a35a285b22eaafd8a36692e350cc0520c28dce1e",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "voiceover-utility",
+    "Name": "Voiceover Utility",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/voiceover-utility-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/voiceover-utility-2026-09-23/1024.png",
+    "Aliases": [
+      "voiceover-utility",
+      "Voiceover Utility",
+      "旁白实用工具"
+    ],
+    "NameZh": "旁白实用工具",
+    "Sha256": "229273cff665c42fb1746714fab98e7fffc8a3182938852d7572979207d57021",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "weather",
+    "Name": "Weather",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/weather-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/weather-2026-09-23/1024.png",
+    "Aliases": [
+      "weather",
+      "Weather",
+      "天气"
+    ],
+    "NameZh": "天气",
+    "Sha256": "e9ead9eccf4cc2e40e474fe53b890a50ad3b23b32dd22704ee5051b6db940f3e",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "widgetkit-simulator",
+    "Name": "WidgetKit Simulator",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/widgetkit-simulator-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/widgetkit-simulator-2026-09-23/1024.png",
+    "Aliases": [
+      "widgetkit-simulator",
+      "WidgetKit Simulator"
+    ],
+    "NameZh": "WidgetKit Simulator",
+    "Sha256": "fe11df8a8e71ec8d9ddf587545aae6654385081c46e28edb05e267dfb5dc6e2c",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "wireless-diagnostics",
+    "Name": "Wireless Diagnostics",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/wireless-diagnostics-2026-09-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/wireless-diagnostics-2026-09-23/1024.png",
+    "Aliases": [
+      "wireless-diagnostics",
+      "Wireless Diagnostics",
+      "无线诊断"
+    ],
+    "NameZh": "无线诊断",
+    "Sha256": "a6bc31c8a1a6cc84c4813df1252286884fa4a9b32ea5c6ca9354d389632d9bf2",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "apple-developer",
+    "Name": "Apple Developer",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/apple-developer-2026-05-18/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/apple-developer-2026-05-18/1024.png",
+    "Aliases": [
+      "apple-developer",
+      "Apple Developer"
+    ],
+    "NameZh": "Apple Developer",
+    "Sha256": "1c1c6c03444bf30a8423f9f8b07e106f45e092298d903ee09cbc4b4f84e57fef",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "imovie",
+    "Name": "iMovie",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/imovie-2026-05-18/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/imovie-2026-05-18/1024.png",
+    "Aliases": [
+      "imovie",
+      "iMovie"
+    ],
+    "NameZh": "iMovie",
+    "Sha256": "7c9fa6e33ce1fb5c3d0a91073da18f6fd63270604ff80b211365c7af0e9c2241",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "logic-pro",
+    "Name": "Logic Pro",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/logic-pro-2026-02-05/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/logic-pro-2026-02-05/1024.png",
+    "Aliases": [
+      "logic-pro",
+      "Logic Pro"
+    ],
+    "NameZh": "Logic Pro",
+    "Sha256": "d8523a396181db5f751ba6c9b8005b680b977e2a84df50f7cbf2591aac1370b4",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "mainstage",
+    "Name": "MainStage",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/mainstage-2026-02-05/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/mainstage-2026-02-05/1024.png",
+    "Aliases": [
+      "mainstage",
+      "MainStage"
+    ],
+    "NameZh": "MainStage",
+    "Sha256": "386766e7c3aaf3f09cea7b68faa51539f4adc14b3d59f5f23730001356e939a0",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "apple-configurator",
+    "Name": "Apple Configurator",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/apple-configurator-2026-02-04/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/apple-configurator-2026-02-04/1024.png",
+    "Aliases": [
+      "apple-configurator",
+      "Apple Configurator"
+    ],
+    "NameZh": "Apple Configurator",
+    "Sha256": "5a536e8d35c54d17a1df46720284e62108b03a5069d0a283394ce048e794e2e8",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "compressor-encode-media",
+    "Name": "Compressor: Encode Media",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/compressor-encode-media-2026-02-04/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/compressor-encode-media-2026-02-04/1024.png",
+    "Aliases": [
+      "compressor-encode-media",
+      "Compressor: Encode Media"
+    ],
+    "NameZh": "Compressor: Encode Media",
+    "Sha256": "95d4a00064860e871a0605add7b5cc787cd435fac19142d65bfeec59a6e28a72",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "final-cut-pro-create-video",
+    "Name": "Final Cut Pro: Create Video",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/final-cut-pro-create-video-2026-02-04/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/final-cut-pro-create-video-2026-02-04/1024.png",
+    "Aliases": [
+      "final-cut-pro-create-video",
+      "Final Cut Pro: Create Video"
+    ],
+    "NameZh": "Final Cut Pro: Create Video",
+    "Sha256": "13e295d4eca65c531c74598cc105c5f9ed70d2b8de3038f51912becc8a39b081",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "keynote-design-presentations",
+    "Name": "Keynote: Design Presentations",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/keynote-design-presentations-2026-02-04/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/keynote-design-presentations-2026-02-04/1024.png",
+    "Aliases": [
+      "keynote-design-presentations",
+      "Keynote: Design Presentations"
+    ],
+    "NameZh": "Keynote: Design Presentations",
+    "Sha256": "1829ce844118c137b401dc1eaec12ac700de2f770e70d5d192ae37ed1188ca86",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "logic-pro-make-music",
+    "Name": "Logic Pro: Make Music",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/logic-pro-make-music-2026-02-04/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/logic-pro-make-music-2026-02-04/1024.png",
+    "Aliases": [
+      "logic-pro-make-music",
+      "Logic Pro: Make Music"
+    ],
+    "NameZh": "Logic Pro: Make Music",
+    "Sha256": "ceb589033a3ed4b524c29e486e24809905e0cafe3c1992e7df7d1e0d8a22f075",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "mainstage-perform-live",
+    "Name": "MainStage: Perform Live",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/mainstage-perform-live-2026-02-04/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/mainstage-perform-live-2026-02-04/1024.png",
+    "Aliases": [
+      "mainstage-perform-live",
+      "MainStage: Perform Live"
+    ],
+    "NameZh": "MainStage: Perform Live",
+    "Sha256": "38ba0b4be47b584e642238ae3280c5cefc08ea5329e4f2c285435a0dd9f6fba5",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "motion-animate-effects",
+    "Name": "Motion: Animate Effects",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/motion-animate-effects-2026-02-04/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/motion-animate-effects-2026-02-04/1024.png",
+    "Aliases": [
+      "motion-animate-effects",
+      "Motion: Animate Effects"
+    ],
+    "NameZh": "Motion: Animate Effects",
+    "Sha256": "7e19f494bb07f16ecf67151739171bcec592bdbc402ca4c66d38d766de599ba1",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "numbers-make-spreadsheets",
+    "Name": "Numbers: Make Spreadsheets",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/numbers-make-spreadsheets-2026-02-04/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/numbers-make-spreadsheets-2026-02-04/1024.png",
+    "Aliases": [
+      "numbers-make-spreadsheets",
+      "Numbers: Make Spreadsheets"
+    ],
+    "NameZh": "Numbers: Make Spreadsheets",
+    "Sha256": "bd6a7220e24c4316212ff7aac5ba111212543566014fa404facd3acc6a26d90f",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "pages-create-documents",
+    "Name": "Pages: Create Documents",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/pages-create-documents-2026-02-04/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/pages-create-documents-2026-02-04/1024.png",
+    "Aliases": [
+      "pages-create-documents",
+      "Pages: Create Documents"
+    ],
+    "NameZh": "Pages: Create Documents",
+    "Sha256": "4075323402b8f93596fb057b91589f696db7e5c25bc31e08adfd126c89ef36c6",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "pixelmator-pro-edit-images",
+    "Name": "Pixelmator Pro: Edit Images",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/pixelmator-pro-edit-images-2026-02-04/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/pixelmator-pro-edit-images-2026-02-04/1024.png",
+    "Aliases": [
+      "pixelmator-pro-edit-images",
+      "Pixelmator Pro: Edit Images"
+    ],
+    "NameZh": "Pixelmator Pro: Edit Images",
+    "Sha256": "7844096fb923c985a676812a5a60b661a6cd0f2c414d36b6cd1d88cbb7dba2dc",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "apple-remote-desktop",
+    "Name": "Apple Remote Desktop",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/apple-remote-desktop-2025-11-17/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/apple-remote-desktop-2025-11-17/1024.png",
+    "Aliases": [
+      "apple-remote-desktop",
+      "Apple Remote Desktop"
+    ],
+    "NameZh": "Apple Remote Desktop",
+    "Sha256": "c728784ccfd2e35daa37f8a614285e34c739c007ae6aa7f4c23888092a9cc2c4",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "quicktime",
+    "Name": "Quicktime",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/quicktime-2025-11-14/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/quicktime-2025-11-14/1024.png",
+    "Aliases": [
+      "quicktime",
+      "Quicktime"
+    ],
+    "NameZh": "Quicktime",
+    "Sha256": "9ae41c4fce54ea46bce3d6b590406c887f406aa950ddd1d3f69e79cbfc795644",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "testflight",
+    "Name": "TestFlight",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/testflight-2025-11-14/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/testflight-2025-11-14/1024.png",
+    "Aliases": [
+      "testflight",
+      "TestFlight"
+    ],
+    "NameZh": "TestFlight",
+    "Sha256": "219584cf028565e534d7d5b4be9d52392d2cf4ddc9503ec6a2dad7827b08abec",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "textedit",
+    "Name": "TextEdit",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/textedit-2025-11-14/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/textedit-2025-11-14/1024.png",
+    "Aliases": [
+      "textedit",
+      "TextEdit",
+      "文本编辑"
+    ],
+    "NameZh": "文本编辑",
+    "Sha256": "0a137536a59a493821d33d62ba8073c8710489b42eb12a39cb3c30cbe6e9b4dd",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "keynote",
+    "Name": "Keynote",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/keynote-2025-11-13/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/keynote-2025-11-13/1024.png",
+    "Aliases": [
+      "keynote",
+      "Keynote"
+    ],
+    "NameZh": "Keynote",
+    "Sha256": "70ec763a9fa4fb25d603277f6f273e056204201f7f2af88265cd113fc4cf0634",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "final-cut-pro",
+    "Name": "Final Cut Pro",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/final-cut-pro-2025-11-10/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/final-cut-pro-2025-11-10/1024.png",
+    "Aliases": [
+      "final-cut-pro",
+      "Final Cut Pro"
+    ],
+    "NameZh": "Final Cut Pro",
+    "Sha256": "07830b4f2f2509548797a3388ed0bda870886c806e2d4e104d6fb64e501769f6",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "photomator-photo-editor",
+    "Name": "Photomator – Photo Editor",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/photomator-photo-editor-2025-05-29/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/photomator-photo-editor-2025-05-29/1024.png",
+    "Aliases": [
+      "photomator-photo-editor",
+      "Photomator – Photo Editor"
+    ],
+    "NameZh": "Photomator – Photo Editor",
+    "Sha256": "3a949f28fe7d7f4cd22f0d138ff72fbcd0a9c9c7d2e3d2b31d951440839d1292",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "transporter",
+    "Name": "Transporter",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/transporter-2025-05-29/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/transporter-2025-05-29/1024.png",
+    "Aliases": [
+      "transporter",
+      "Transporter"
+    ],
+    "NameZh": "Transporter",
+    "Sha256": "b384579abcc198e9630c53109053bc2b694f5cc7abd737a7f0f314a4e79a5b08",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "shazam-identify-songs",
+    "Name": "Shazam: Identify Songs",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/shazam-identify-songs-2025-04-26/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/shazam-identify-songs-2025-04-26/1024.png",
+    "Aliases": [
+      "shazam-identify-songs",
+      "Shazam: Identify Songs"
+    ],
+    "NameZh": "Shazam: Identify Songs",
+    "Sha256": "0954f2541762664a3ad6a71cdb7167cf7346220cc5fbd351e2ba2eef1d10a24c",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "macos-sequoia",
+    "Name": "macOS Sequoia",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/macos-sequoia-2024-10-08/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/macos-sequoia-2024-10-08/1024.png",
+    "Aliases": [
+      "macos-sequoia",
+      "macOS Sequoia"
+    ],
+    "NameZh": "macOS Sequoia",
+    "Sha256": "c4bb29441759e9c97b816989797205a004663194cab7418ec20a7440bf308acd",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "macos-ventura",
+    "Name": "macOS Ventura",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/macos-ventura-2024-04-23/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/macos-ventura-2024-04-23/1024.png",
+    "Aliases": [
+      "macos-ventura",
+      "macOS Ventura"
+    ],
+    "NameZh": "macOS Ventura",
+    "Sha256": "7fc0ff0b49c15664a7c440a5ae6a52c9f98a3c4a35c741a58c4fe5047f375ec4",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "macos-sonoma",
+    "Name": "macOS Sonoma",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/macos-sonoma-2023-09-26/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/macos-sonoma-2023-09-26/1024.png",
+    "Aliases": [
+      "macos-sonoma",
+      "macOS Sonoma"
+    ],
+    "NameZh": "macOS Sonoma",
+    "Sha256": "570350a7158c2be465d01563cd39bd72681fcee4ab5a9892cf3f69c89ff5e08d",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "reality-composer",
+    "Name": "Reality Composer",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/reality-composer-2023-05-22/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/reality-composer-2023-05-22/1024.png",
+    "Aliases": [
+      "reality-composer",
+      "Reality Composer"
+    ],
+    "NameZh": "Reality Composer",
+    "Sha256": "72730b22a373add92daf4f9358b5ae76168e85417c85ab5c9376703e53ae63db",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "simulator",
+    "Name": "Simulator",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/simulator-2022-11-09/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/simulator-2022-11-09/1024.png",
+    "Aliases": [
+      "simulator",
+      "Simulator"
+    ],
+    "NameZh": "Simulator",
+    "Sha256": "5e9ff53d4b824418675dc6ed56ee59b985ffcf9e35ac0e334b48acdfcd2548c0",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "apple-configurator-2",
+    "Name": "Apple Configurator 2",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/apple-configurator-2-2021-11-15/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/apple-configurator-2-2021-11-15/1024.png",
+    "Aliases": [
+      "apple-configurator-2",
+      "Apple Configurator 2"
+    ],
+    "NameZh": "Apple Configurator 2",
+    "Sha256": "37ebfb7b0275874a985551fd84838d436c40baacc18164ed20cf9432760fc02d",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "macos-monterey",
+    "Name": "macOS Monterey",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/macos-monterey-2021-11-15/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/macos-monterey-2021-11-15/1024.png",
+    "Aliases": [
+      "macos-monterey",
+      "macOS Monterey"
+    ],
+    "NameZh": "macOS Monterey",
+    "Sha256": "4caefc8b632cd292c0746b02813377109a3c2a8f2f70dd63cbde5dab7c8b5de7",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "numbers",
+    "Name": "Numbers",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/numbers-2021-11-15/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/numbers-2021-11-15/1024.png",
+    "Aliases": [
+      "numbers",
+      "Numbers"
+    ],
+    "NameZh": "Numbers",
+    "Sha256": "eaf27dbfb1086017045de954aa62f34453e4da8927fc648b08bd454aa6c012af",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "pages",
+    "Name": "Pages",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/pages-2021-11-15/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/pages-2021-11-15/1024.png",
+    "Aliases": [
+      "pages",
+      "Pages"
+    ],
+    "NameZh": "Pages",
+    "Sha256": "2c0c38e3192e8e36f9aa83b3cabb0c26fe9660b2b75acfc1670e30c947764fa2",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "system-preferences",
+    "Name": "System Preferences",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/system-preferences-2021-06-03/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/system-preferences-2021-06-03/1024.png",
+    "Aliases": [
+      "system-preferences",
+      "System Preferences"
+    ],
+    "NameZh": "System Preferences",
+    "Sha256": "da3302fb1e2a5814b53c7ee11d0498fe511a121afffe5cba7cd1b40eef199035",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "boot-camp-assistant",
+    "Name": "Boot Camp Assistant",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/boot-camp-assistant-2021-04-29/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/boot-camp-assistant-2021-04-29/1024.png",
+    "Aliases": [
+      "boot-camp-assistant",
+      "Boot Camp Assistant",
+      "启动转换助理"
+    ],
+    "NameZh": "启动转换助理",
+    "Sha256": "ff3df2ee03c52399b47225ea8e68b14af7572cec7aa09f940b5fa03572c1a42e",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "compressor",
+    "Name": "Compressor",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/compressor-2020-12-10/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/compressor-2020-12-10/1024.png",
+    "Aliases": [
+      "compressor",
+      "Compressor"
+    ],
+    "NameZh": "Compressor",
+    "Sha256": "a07287e78f3c4e51c5bfe5cebbc65e47975dba9a628395db0ed4d6d8539d9d7d",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "garageband",
+    "Name": "GarageBand",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/garageband-2020-12-10/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/garageband-2020-12-10/1024.png",
+    "Aliases": [
+      "garageband",
+      "GarageBand"
+    ],
+    "NameZh": "GarageBand",
+    "Sha256": "e747e468841ea445434f9ecf97f669d2e79bc30d800b60fede1dd60823d42c79",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "motion",
+    "Name": "Motion",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/motion-2020-12-10/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/motion-2020-12-10/1024.png",
+    "Aliases": [
+      "motion",
+      "Motion"
+    ],
+    "NameZh": "Motion",
+    "Sha256": "ca42fb6b6ffe05a1d2668dd0ed87ac2848c58bf376ddd9497e976f4e29229626",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "swift-playgrounds",
+    "Name": "Swift Playgrounds",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/swift-playgrounds-2020-12-10/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/swift-playgrounds-2020-12-10/1024.png",
+    "Aliases": [
+      "swift-playgrounds",
+      "Swift Playgrounds"
+    ],
+    "NameZh": "Swift Playgrounds",
+    "Sha256": "0576d7f702a37c7277ccf8d7052a6170be4b642a218ca51517b376ee83d55d8f",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "macos-big-sur",
+    "Name": "macOS Big Sur",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/macos-big-sur-2020-11-19/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/macos-big-sur-2020-11-19/1024.png",
+    "Aliases": [
+      "macos-big-sur",
+      "macOS Big Sur"
+    ],
+    "NameZh": "macOS Big Sur",
+    "Sha256": "d35f242f2c82b223a30f1677e6888e2412e0a3c65b22c58609ff11c96dd5716f",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "macos-catalina",
+    "Name": "macOS Catalina",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/macos-catalina-2019-10-08/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/macos-catalina-2019-10-08/1024.png",
+    "Aliases": [
+      "macos-catalina",
+      "macOS Catalina"
+    ],
+    "NameZh": "macOS Catalina",
+    "Sha256": "cc0c5424dcaef18e9cf1f42a93bbb4288a2aac975e1a10afd7497f4f4d3fcc23",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "macos-mojave",
+    "Name": "macOS Mojave",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/macos-mojave-2018-10-12/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/macos-mojave-2018-10-12/1024.png",
+    "Aliases": [
+      "macos-mojave",
+      "macOS Mojave"
+    ],
+    "NameZh": "macOS Mojave",
+    "Sha256": "825e6aed179d0544578ab6bd19ad585c34d9c4df57b61e76afd573e71d2b8d7c",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "macos-high-sierra",
+    "Name": "macOS High Sierra",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/macos-high-sierra-2017-12-31/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/macos-high-sierra-2017-12-31/1024.png",
+    "Aliases": [
+      "macos-high-sierra",
+      "macOS High Sierra"
+    ],
+    "NameZh": "macOS High Sierra",
+    "Sha256": "58e148c604aa34e9876fe33e48d87f9fdbd0cf25f78ce749311ab71e1f7c7198",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "macos-sierra",
+    "Name": "macOS Sierra",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/macos-sierra-2017-02-02/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/macos-sierra-2017-02-02/1024.png",
+    "Aliases": [
+      "macos-sierra",
+      "macOS Sierra"
+    ],
+    "NameZh": "macOS Sierra",
+    "Sha256": "71d5c2e9da41591efac7655da42c09cfad070a863cfaffd0fb4f724fafd0ef62",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "os-x-el-capitan",
+    "Name": "OS X El Capitan",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/os-x-el-capitan-2016-03-18/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/os-x-el-capitan-2016-03-18/512.png",
+    "Aliases": [
+      "os-x-el-capitan",
+      "OS X El Capitan"
+    ],
+    "NameZh": "OS X El Capitan",
+    "Sha256": "a248ca4cbff9d51cdbecac1bd7419cfac791fa3c9b44a147396b0ba74fc8e51b",
+    "Width": 512,
+    "Height": 512
+  },
+  {
+    "Id": "ibooks-author",
+    "Name": "iBooks Author",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/ibooks-author-2015-04-14/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/ibooks-author-2015-04-14/512.png",
+    "Aliases": [
+      "ibooks-author",
+      "iBooks Author"
+    ],
+    "NameZh": "iBooks Author",
+    "Sha256": "5e9265542adc4a8df450d582acf7759a6b8615bf69e0f7335bb446488ef81947",
+    "Width": 512,
+    "Height": 512
+  },
+  {
+    "Id": "logic-pro-x",
+    "Name": "Logic Pro X",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/logic-pro-x-2015-04-14/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/logic-pro-x-2015-04-14/512.png",
+    "Aliases": [
+      "logic-pro-x",
+      "Logic Pro X"
+    ],
+    "NameZh": "Logic Pro X",
+    "Sha256": "6684a4fbc1244a446f7a5d9977179fbccaa88d71bade02a89e9dddf0ad50d227",
+    "Width": 512,
+    "Height": 512
+  },
+  {
+    "Id": "os-x-server",
+    "Name": "OS X Server",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/os-x-server-2015-04-14/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/os-x-server-2015-04-14/512.png",
+    "Aliases": [
+      "os-x-server",
+      "OS X Server"
+    ],
+    "NameZh": "OS X Server",
+    "Sha256": "0618010bd25f326c896a8f377d1f67401e56fc4fb9afb5137ca89366a6631f63",
+    "Width": 512,
+    "Height": 512
+  },
+  {
+    "Id": "mainstage-3",
+    "Name": "MainStage 3",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/mainstage-3-2015-03-13/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/mainstage-3-2015-03-13/512.png",
+    "Aliases": [
+      "mainstage-3",
+      "MainStage 3"
+    ],
+    "NameZh": "MainStage 3",
+    "Sha256": "7d8c055960413a08a57ffaa4e36fa176790d951d4bb1f08b4e9906c35e0bd38f",
+    "Width": 512,
+    "Height": 512
+  },
+  {
+    "Id": "iphoto",
+    "Name": "iPhoto",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/iphoto-2014-09-22/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/iphoto-2014-09-22/512.png",
+    "Aliases": [
+      "iphoto",
+      "iPhoto"
+    ],
+    "NameZh": "iPhoto",
+    "Sha256": "5cca5791110b14c3a3da2fd66ad06d2a0ba0131736c4369ea1ddd56728cb73da",
+    "Width": 512,
+    "Height": 512
+  },
+  {
+    "Id": "aperture",
+    "Name": "Aperture",
+    "Category": "Apple",
+    "SourcePage": "https://www.macosicongallery.com/icons/aperture-2011-10-19/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/aperture-2011-10-19/512.png",
+    "Aliases": [
+      "aperture",
+      "Aperture"
+    ],
+    "NameZh": "Aperture",
+    "Sha256": "306691631a3e1f21e89974db7be2590f7d66afb389de3b7c17b02ca3fdccb1a7",
+    "Width": 512,
+    "Height": 512
+  },
+  {
+    "Id": "firefox",
+    "Name": "Firefox",
+    "Category": "跨平台应用",
+    "SourcePage": "https://www.macosicongallery.com/icons/firefox-2021-05-20/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/firefox-2021-05-20/1024.png",
+    "Aliases": [
+      "firefox",
+      "Firefox",
+      "Firefox 浏览器",
+      "火狐"
+    ],
+    "NameZh": "Firefox 浏览器",
+    "Sha256": "aecd7e4f10e6b54a5c7c705f3f0f7ac724acf298c73d10d0031b46ffa39f55f4",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "wechat",
+    "Name": "WeChat",
+    "Category": "跨平台应用",
+    "SourcePage": "https://www.macosicongallery.com/icons/wechat-2015-12-07/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/wechat-2015-12-07/512.png",
+    "Aliases": [
+      "wechat",
+      "WeChat",
+      "微信",
+      "weixin",
+      "wechatapp"
+    ],
+    "NameZh": "微信",
+    "Sha256": "3a6bca311e73fc6aa1af985536c6c78045c07f5ed1e1b3b3a68ebc75d79bb0f1",
+    "Width": 512,
+    "Height": 512
+  },
+  {
+    "Id": "telegram",
+    "Name": "Telegram",
+    "Category": "跨平台应用",
+    "SourcePage": "https://www.macosicongallery.com/icons/telegram-2021-07-12/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/telegram-2021-07-12/1024.png",
+    "Aliases": [
+      "telegram",
+      "Telegram",
+      "telegramdesktop"
+    ],
+    "NameZh": "Telegram",
+    "Sha256": "d0dbc6f46917458562d2d11562fdfb594a0121db5914d47e99bdaf283c9a229e",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "zoom",
+    "Name": "Zoom",
+    "Category": "跨平台应用",
+    "SourcePage": "https://www.macosicongallery.com/icons/zoom-2021-05-20/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/zoom-2021-05-20/1024.png",
+    "Aliases": [
+      "zoom",
+      "Zoom",
+      "Zoom 会议",
+      "zoommeetings"
+    ],
+    "NameZh": "Zoom 会议",
+    "Sha256": "b2b65d6335cec80a31ec17ce93a5beddcb89a5dcae3b846319e11c1765c8ff90",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "microsoft-word",
+    "Name": "Microsoft Word",
+    "Category": "跨平台应用",
+    "SourcePage": "https://www.macosicongallery.com/icons/microsoft-word-2025-11-20/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/microsoft-word-2025-11-20/1024.png",
+    "Aliases": [
+      "microsoft-word",
+      "Microsoft Word",
+      "Word 文档",
+      "winword",
+      "word",
+      "microsoftword",
+      "Word文档"
+    ],
+    "NameZh": "Word 文档",
+    "Sha256": "995d1205b3aab987e0c3ccec299fa5afe8dc8bc18fbbc07547d3b860204b954b",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "microsoft-excel",
+    "Name": "Microsoft Excel",
+    "Category": "跨平台应用",
+    "SourcePage": "https://www.macosicongallery.com/icons/microsoft-excel-2025-11-20/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/microsoft-excel-2025-11-20/1024.png",
+    "Aliases": [
+      "microsoft-excel",
+      "Microsoft Excel",
+      "Excel 表格",
+      "excel",
+      "microsoftexcel"
+    ],
+    "NameZh": "Excel 表格",
+    "Sha256": "81144fb078476955d6384aa11f4fbe1406f3252c578f0ee6ca02f85571cc954b",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "microsoft-powerpoint",
+    "Name": "Microsoft PowerPoint",
+    "Category": "跨平台应用",
+    "SourcePage": "https://www.macosicongallery.com/icons/microsoft-powerpoint-2025-11-20/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/microsoft-powerpoint-2025-11-20/1024.png",
+    "Aliases": [
+      "microsoft-powerpoint",
+      "Microsoft PowerPoint",
+      "PowerPoint 演示",
+      "powerpnt",
+      "powerpoint"
+    ],
+    "NameZh": "PowerPoint 演示",
+    "Sha256": "862505e0153aaea9c6d1465b41fd5f9bda56fa16a9866f1efc381fc06626479c",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "microsoft-outlook",
+    "Name": "Microsoft Outlook",
+    "Category": "跨平台应用",
+    "SourcePage": "https://www.macosicongallery.com/icons/microsoft-outlook-2025-11-20/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/microsoft-outlook-2025-11-20/1024.png",
+    "Aliases": [
+      "microsoft-outlook",
+      "Microsoft Outlook",
+      "Outlook 邮件",
+      "outlook",
+      "olk"
+    ],
+    "NameZh": "Outlook 邮件",
+    "Sha256": "76e6619970fe71d91573af6e4b1748bf83d75abb5cb0e5bc9995725dd8fb7e2f",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "microsoft-onenote",
+    "Name": "Microsoft OneNote",
+    "Category": "跨平台应用",
+    "SourcePage": "https://www.macosicongallery.com/icons/microsoft-onenote-2025-11-20/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/microsoft-onenote-2025-11-20/1024.png",
+    "Aliases": [
+      "microsoft-onenote",
+      "Microsoft OneNote",
+      "OneNote 笔记",
+      "onenote"
+    ],
+    "NameZh": "OneNote 笔记",
+    "Sha256": "54ef42325e8f466ba49677271adc809b8c83b597cc44a4749eb2a380ea991adb",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "figma",
+    "Name": "Figma",
+    "Category": "跨平台应用",
+    "SourcePage": "https://www.macosicongallery.com/icons/figma-2021-05-05/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/figma-2021-05-05/1024.png",
+    "Aliases": [
+      "figma",
+      "Figma"
+    ],
+    "NameZh": "Figma",
+    "Sha256": "f2d0e47e7eaaa89ee156410e3299224864ea8ba76a8144c732b829b89711d685",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "evernote",
+    "Name": "Evernote",
+    "Category": "跨平台应用",
+    "SourcePage": "https://www.macosicongallery.com/icons/evernote-2015-03-05/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/evernote-2015-03-05/512.png",
+    "Aliases": [
+      "evernote",
+      "Evernote"
+    ],
+    "NameZh": "Evernote",
+    "Sha256": "e50b8e06132d0dbfdfd80d8270f468c799d1144a5fe93b7523a6549f1ae0ccd7",
+    "Width": 512,
+    "Height": 512
+  },
+  {
+    "Id": "1password",
+    "Name": "1Password",
+    "Category": "跨平台应用",
+    "SourcePage": "https://www.macosicongallery.com/icons/1password-2014-10-21/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/1password-2014-10-21/512.png",
+    "Aliases": [
+      "1password",
+      "1Password"
+    ],
+    "NameZh": "1Password",
+    "Sha256": "2580e1b655245ccd7c9a9562839d56bbe5b981816265a3ddd0aeb406e0ec3583",
+    "Width": 512,
+    "Height": 512
+  },
+  {
+    "Id": "reeder",
+    "Name": "Reeder",
+    "Category": "跨平台应用",
+    "SourcePage": "https://www.macosicongallery.com/icons/reeder-2012-04-19/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/reeder-2012-04-19/512.png",
+    "Aliases": [
+      "reeder",
+      "Reeder"
+    ],
+    "NameZh": "Reeder",
+    "Sha256": "cb65b4f7a0f7d721c21581b3d9f4a1e2e53f5aa000cfff414598b19df33ac15a",
+    "Width": 512,
+    "Height": 512
+  },
+  {
+    "Id": "fantastical",
+    "Name": "Fantastical",
+    "Category": "跨平台应用",
+    "SourcePage": "https://www.macosicongallery.com/icons/fantastical-2013-07-08/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/fantastical-2013-07-08/512.png",
+    "Aliases": [
+      "fantastical",
+      "Fantastical"
+    ],
+    "NameZh": "Fantastical",
+    "Sha256": "f4d617618e5a082bf7fdebfb141a41a2d103afa1455be00ce82583b7172b6813",
+    "Width": 512,
+    "Height": 512
+  },
+  {
+    "Id": "things",
+    "Name": "Things",
+    "Category": "跨平台应用",
+    "SourcePage": "https://www.macosicongallery.com/icons/things-2012-08-13/",
+    "Url": "https://cdn.jim-nielsen.com/icongallery/macos/things-2012-08-13/512.png",
+    "Aliases": [
+      "things",
+      "Things"
+    ],
+    "NameZh": "Things",
+    "Sha256": "75bfc49addd923d04ceef5ef5ebf9bb01b92104bc0c7998ec1c18ccfa4a2ae0d",
+    "Width": 512,
+    "Height": 512
+  },
+  {
+    "Id": "visual-studio-code",
+    "Name": "Visual Studio Code",
+    "NameZh": "Visual Studio Code",
+    "Category": "跨平台应用",
+    "Aliases": [
+      "code",
+      "code-insiders",
+      "vscode",
+      "visualstudiocode"
+    ],
+    "SourcePage": "https://github.com/microsoft/vscode/blob/main/resources/darwin/code.icns",
+    "Url": "https://raw.githubusercontent.com/microsoft/vscode/main/resources/darwin/code.icns",
+    "Sha256": "ec06a3fa11ceddb6fbb7782d8e9c92859821657028103caebaaba78f8fc44994",
+    "Width": 1024,
+    "Height": 1024
+  },
+  {
+    "Id": "mac-apps",
+    "Name": "Apps",
+    "NameZh": "应用启动器",
+    "Category": "Apple",
+    "Aliases": [
+      "Apps",
+      "Launchpad",
+      "应用启动器"
+    ],
+    "SourcePage": "https://support.apple.com/en-us/guide/mac-help/mchl110b00b7/mac",
+    "Url": "https://ipcdn-web.apple.com/assets/v2/web/c21fff46-091c-4cd9-8841-54e864775d38",
+    "Width": 60,
+    "Height": 60,
+    "Sha256": "66cc0329efd80865a20346d3d4eae330480190a7f2dfb7f1a935ebcc03ef93d7"
+  },
+  {
+    "Id": "iphone-mirroring",
+    "Name": "iPhone Mirroring",
+    "NameZh": "iPhone 镜像",
+    "Category": "Apple",
+    "Aliases": [
+      "iPhone Mirroring",
+      "iPhone 镜像"
+    ],
+    "SourcePage": "https://support.apple.com/en-us/guide/mac-help/mchl110b00b7/mac",
+    "Url": "https://ipcdn-web.apple.com/assets/v2/web/24aef5b0-45f2-457f-8f11-03ed9c9f12fe",
+    "Width": 60,
+    "Height": 60,
+    "Sha256": "e8f57a105688a4f0fb69c68e805b0e98b84d4cd70f93a0019d4d22552729c450"
+  }
+]

@@ -1,0 +1,21 @@
+﻿using System;using System.Drawing;using System.Runtime.InteropServices;using System.Diagnostics;using System.Windows.Forms;
+namespace NEXA {
+public sealed class NativeTrayIcon:IDisposable {
+ [StructLayout(LayoutKind.Sequential,CharSet=CharSet.Unicode)]struct Data{public uint Size;public IntPtr Window;public uint Id,Flags,Callback;public IntPtr Icon;[MarshalAs(UnmanagedType.ByValTStr,SizeConst=128)]public string Tip;public uint State,StateMask;[MarshalAs(UnmanagedType.ByValTStr,SizeConst=256)]public string Info;public uint Timeout;[MarshalAs(UnmanagedType.ByValTStr,SizeConst=64)]public string Title;public uint InfoFlags;public Guid Guid;public IntPtr Balloon;}
+ [DllImport("shell32.dll",CharSet=CharSet.Unicode)]static extern bool Shell_NotifyIcon(uint message,ref Data data);
+ [DllImport("user32.dll",CharSet=CharSet.Unicode)]static extern uint RegisterWindowMessage(string name);
+ public bool LastAddSucceeded{get;private set;}public bool LastDeleteSucceeded{get;private set;}public const int Callback=0x8090;public static readonly uint TaskbarCreated=RegisterWindowMessage("TaskbarCreated");readonly IntPtr owner;bool visible,disposed;Icon icon;string text="NEXA";public ContextMenuStrip ContextMenuStrip{get;set;}public event EventHandler DoubleClick;
+ public NativeTrayIcon(IntPtr window){owner=window;}
+ static Guid Identity(int pid){byte[] bytes=new Guid("20416d7a-9e11-4c00-a212-15b8d970dd92").ToByteArray();Array.Copy(BitConverter.GetBytes(pid),0,bytes,0,4);Array.Copy(BitConverter.GetBytes(Process.GetCurrentProcess().SessionId),0,bytes,4,4);return new Guid(bytes);}
+ Data Create(){return new Data{Size=(uint)Marshal.SizeOf(typeof(Data)),Window=owner,Id=1,Flags=0x20|1|2|4,Callback=Callback,Icon=icon==null?IntPtr.Zero:icon.Handle,Tip=text.Length>127?text.Substring(0,127):text,Guid=Identity(Process.GetCurrentProcess().Id)};}
+ public Icon Icon{get{return icon;}set{icon=value;Update();}}public string Text{get{return text;}set{text=value??"NEXA";Update();}}public bool Visible{get{return visible;}set{if(disposed)return;if(value==visible)return;visible=value;if(value)Recreate();else DeleteForPid(Process.GetCurrentProcess().Id);}}
+ void Update(){if(visible&&!disposed){var data=Create();Shell_NotifyIcon(1,ref data);}}
+ public void Recreate(){if(!visible||disposed)return;DeleteForPid(Process.GetCurrentProcess().Id);var data=Create();bool ok=Shell_NotifyIcon(0,ref data);LastAddSucceeded=ok;DiagnosticJournal.Mark(ok?"tray-add-ok":"tray-add-failed");}
+ public static bool DeleteForPid(int pid){var data=new Data{Size=(uint)Marshal.SizeOf(typeof(Data)),Flags=0x20,Guid=Identity(pid)};return Shell_NotifyIcon(2,ref data);}
+ public void Dispatch(IntPtr detail){int message=detail.ToInt32();if(message==0x203){var handler=DoubleClick;if(handler!=null)handler(this,EventArgs.Empty);}else if(message==0x205&&ContextMenuStrip!=null)ContextMenuStrip.Show(Cursor.Position);}
+ public void ShowBalloonTip(int milliseconds,string title,string content,ToolTipIcon kind){if(!visible||disposed)return;var data=Create();data.Flags=0x20|0x10;data.Title=title.Length>63?title.Substring(0,63):title;data.Info=content.Length>255?content.Substring(0,255):content;data.InfoFlags=kind==ToolTipIcon.Warning?2u:kind==ToolTipIcon.Error?3u:1u;data.Timeout=(uint)milliseconds;Shell_NotifyIcon(1,ref data);}
+ public static void Check(string report){using(var window=new Form()){var tray=new NativeTrayIcon(window.Handle){Icon=Brand.AppIcon,Text="NEXA isolated tray test",Visible=true};if(!tray.LastAddSucceeded)throw new Exception("Shell rejected tray add; interactive Explorer may be unavailable");tray.Recreate();if(!tray.LastAddSucceeded)throw new Exception("Tray recreation failed");tray.Dispose();if(!tray.LastDeleteSucceeded)throw new Exception("Shell rejected tray delete");System.IO.File.WriteAllText(report,"PASS: Shell accepted own test icon add, recreate and NIM_DELETE; no Explorer restart or other application icon was modified.\r\nThis tests Shell API acceptance; actual Explorer restart broadcast and post-crash cleanup still require visual verification.\r\n");}}
+ public void Dispose(){if(disposed)return;LastDeleteSucceeded=DeleteForPid(Process.GetCurrentProcess().Id);visible=false;disposed=true;DiagnosticJournal.Mark("tray-delete");}
+}
+}
+

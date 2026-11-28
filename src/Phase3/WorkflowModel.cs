@@ -1,0 +1,42 @@
+﻿using System;using System.IO;using System.Linq;using System.Collections.Generic;using System.Web.Script.Serialization;
+namespace NEXA {
+public sealed class InteractionOptions {public bool LongHoldMore=false,FixedDirections=false;public int HoldMilliseconds=650;public void Validate(int tap){if(HoldMilliseconds<350||HoldMilliseconds>2000||(LongHoldMore&&HoldMilliseconds<=tap+100))throw new Exception("长按阈值须为350–2000ms，且大于短按阈值至少100ms。");}}
+public static class InteractionDefaults {
+ static AppEntry Function(string id){var f=BuiltinFunctions.Find(id);return new AppEntry{Name=f.Name,Path=id,ActionType="function"};}
+ public static AppEntry[] More(){return new[]{Function("screenshot"),Function("task-view"),Function("clipboard-history"),Function("show-desktop"),Function("media-play-pause"),Function("volume-mute"),Function("record-workflow"),new AppEntry{Name="",Path="",ActionType="none"}};}
+ public static void Normalize(Config c,List<string> notes){if(c.Interaction==null)c.Interaction=new InteractionOptions();if(c.MoreApps==null)c.MoreApps=More();var original=c.MoreApps;var entries=new AppEntry[8];for(int i=0;i<8;i++){var entry=i<original.Length?original[i]:null;if(entry==null)entry=new AppEntry{Name="",Path="",ActionType="none"};if(String.IsNullOrWhiteSpace(entry.Name)&&String.IsNullOrWhiteSpace(entry.Path))entry.ActionType="none";if(entry.ActionType!="none"&&String.IsNullOrWhiteSpace(entry.Name))entry.Name="更多动作 "+(i+1);try{ActionFactory.Validate(entry);}catch{entry.ActionType="none";notes.Add("长按环第"+(i+1)+"项无效，已临时停用");}entries[i]=entry;}c.MoreApps=entries;}
+ public static void Validate(Config c){if(c.Interaction==null)c.Interaction=new InteractionOptions();c.Interaction.Validate(c.TapMilliseconds);if(c.MoreApps==null||c.MoreApps.Length!=8||c.MoreApps.Any(e=>e==null))throw new Exception("长按圆盘需要8个位置，可留空。");foreach(var entry in c.MoreApps){if(String.IsNullOrWhiteSpace(entry.Name)&&String.IsNullOrWhiteSpace(entry.Path))entry.ActionType="none";ActionFactory.Validate(entry);}}
+}
+public sealed class HoldDepth {
+ bool armed,expanded;double began;int threshold;
+ public bool Expanded{get{return expanded;}}public void Begin(bool enabled,double now,int milliseconds){armed=enabled;expanded=false;began=now;threshold=milliseconds;}
+ public void Cancel(){armed=false;}
+ public bool Update(double distance,double dead,double now){if(!armed||expanded)return false;if(distance>=dead){armed=false;return false;}if(now-began<threshold)return false;expanded=true;armed=false;return true;}
+}
+public sealed class MoreContentProvider:IContentProvider,IDisposable {readonly AppProvider inner;public MoreContentProvider(Config settings,WindowProvider windows,Action<string> functions,Func<Action,bool> publish){var copy=new Config{Apps=settings.MoreApps,Interaction=new InteractionOptions{FixedDirections=true}};inner=new AppProvider(copy,windows,functions,publish);}public string Id{get{return "more";}}public RingItem[] Items{get{return inner.Items;}}public void Dispose(){inner.Dispose();}}
+public interface IRecordedAction {AppEntry RecordingEntry{get;}}
+public sealed class DescribedAction:IAction,IRecordedAction {readonly IAction inner;readonly AppEntry entry;public DescribedAction(IAction action,AppEntry description){inner=action;entry=description;}public AppEntry RecordingEntry{get{return entry;}}public void Execute(){inner.Execute();}}
+public interface IAsyncRecordedAction:ICompletingAction {ContextSnapshot RecordingContext{get;}string RecordingOperation{get;}}
+public sealed class WorkflowStep {public string Type="ax",State="success",Message,TargetExecutable,ContextKind,ContextPath,ContextAction;public int DelayMilliseconds;public AppEntry Entry;public string Label{get{return Type=="context-file"?(ContextDefinitions.Find(ContextKind)==null?"情境动作":ContextDefinitions.Find(ContextKind).Find(ContextAction).Name):Entry==null?(Message??"未支持步骤"):Entry.Name;}}}
+public sealed class WorkflowDefinition {
+ public override string ToString(){return Name;}
+ public int SchemaVersion=1;public string Id=Guid.NewGuid().ToString("N"),Name="录制的动作";public bool OneClick=false;public WorkflowStep[] Steps=new WorkflowStep[0];
+ public void Validate(){if(SchemaVersion!=1||!WorkflowStore.ValidId(Id))throw new Exception("不支持的工作流版本或ID。");if(String.IsNullOrWhiteSpace(Name)||Name.Length>120||Steps==null||Steps.Length<1||Steps.Length>32)throw new Exception("工作流须有名称和1–32个步骤。");foreach(var step in Steps){if(step==null||step.State!="success"||step.DelayMilliseconds<0||step.DelayMilliseconds>2000)throw new Exception("存在未完成、失败或未支持的步骤，请先移除。");if(step.Type=="ax"){if(step.Entry==null||step.Entry.ActionType=="workflow"||step.Entry.ActionType=="none")throw new Exception("不支持嵌套或空动作。");ActionFactory.Validate(step.Entry);if(step.Entry.ActionType=="function"&&step.Entry.Path=="lock-screen"&&step!=Steps.Last())throw new Exception("锁屏只能作为最后一步。");if(step.Entry.ActionType=="hotkey"&&String.IsNullOrWhiteSpace(step.TargetExecutable))throw new Exception("快捷键缺少录制时目标应用，不能回放。");}else if(step.Type=="context-file"){var def=ContextDefinitions.Find(step.ContextKind);if((step.ContextKind!="image"&&step.ContextKind!="folder")||def==null||def.Find(step.ContextAction)==null||String.IsNullOrWhiteSpace(step.ContextPath))throw new Exception("情境文件步骤无效。");}else throw new Exception("不支持的工作流步骤。");}if(OneClick&&!WorkflowRules.CanOneClick(Steps))throw new Exception("此序列含快捷键、网址、参数或交互步骤，每次回放必须先确认。");}
+}
+public static class WorkflowRules {
+ public static bool CanOneClick(IEnumerable<WorkflowStep> steps){return steps.All(s=>{if(s.Type!="ax"||s.Entry==null||!String.IsNullOrWhiteSpace(s.Entry.Arguments))return false;var e=s.Entry;if(e.ActionType=="folder")return true;if(e.ActionType!="launch"&&e.ActionType!="file")return false;string extension;try{extension=Path.GetExtension(e.Path??"").ToLowerInvariant();}catch{return false;}return e.ActionType=="launch"?extension==".exe":e.ActionType=="file"&&new[]{".txt",".pdf",".png",".jpg",".jpeg",".bmp",".gif",".docx",".xlsx",".pptx",".mp3",".wav",".mp4"}.Contains(extension);});}
+ public static void SendBoundHotkey(WorkflowStep step,Func<string> foreground,Action<string> send){if(!CorrectTarget(step.TargetExecutable,foreground()))throw new Exception("目标应用不在前台，未发送快捷键。");send(step.Entry.Path);}
+ public static bool CorrectTarget(string expected,string actual){return !String.IsNullOrWhiteSpace(expected)&&!String.IsNullOrWhiteSpace(actual)&&String.Equals(expected,actual,StringComparison.OrdinalIgnoreCase);}
+}
+public static class WorkflowStore {
+ public static string DirectoryPath{get{return Path.Combine(Path.GetDirectoryName(Config.FilePath),"workflows");}}
+ public static bool ValidId(string id){Guid value;return id!=null&&id.Length==32&&Guid.TryParseExact(id,"N",out value);}
+ public static string Serialize(WorkflowDefinition value){return new JavaScriptSerializer{MaxJsonLength=4*1024*1024}.Serialize(value);}
+ public static WorkflowDefinition Parse(string json,bool draft=false){var value=new JavaScriptSerializer{MaxJsonLength=4*1024*1024}.Deserialize<WorkflowDefinition>(json);if(value==null)throw new Exception("工作流为空。");if(!draft)value.Validate();return value;}
+ public static WorkflowDefinition Read(string id){if(!ValidId(id))throw new Exception("工作流ID无效。");return Parse(File.ReadAllText(Path.Combine(DirectoryPath,id+".json")));}
+ internal static void SaveAt(string directory,WorkflowDefinition value){value.Validate();Directory.CreateDirectory(directory);string file=Path.Combine(directory,value.Id+".json");string temporary=Path.Combine(directory,"."+Guid.NewGuid().ToString("N")+".tmp");try{using(var stream=new FileStream(temporary,FileMode.CreateNew,FileAccess.Write,FileShare.None))using(var writer=new StreamWriter(stream,new System.Text.UTF8Encoding(false)))writer.Write(Serialize(value));File.Move(temporary,file);}finally{if(File.Exists(temporary))File.Delete(temporary);}}
+ public static void Save(WorkflowDefinition value){SaveAt(DirectoryPath,value);}
+ public static WorkflowDefinition[] List(){if(!Directory.Exists(DirectoryPath))return new WorkflowDefinition[0];var values=new List<WorkflowDefinition>();foreach(string path in Directory.GetFiles(DirectoryPath,"*.json")){if(!ValidId(Path.GetFileNameWithoutExtension(path)))continue;try{values.Add(Parse(File.ReadAllText(path)));}catch{}}return values.OrderBy(v=>v.Name).ToArray();}
+ public static void Delete(string id){if(!ValidId(id))throw new Exception("工作流ID无效。");File.Delete(Path.Combine(DirectoryPath,id+".json"));}
+}
+}

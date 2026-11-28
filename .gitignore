@@ -1,0 +1,15 @@
+native-build/
+portable/
+bin/
+obj/
+*.exe
+*.dll
+*.pdb
+*.zip
+*.user
+.vs/
+verification/
+native-test-runtime/
+config.json
+config.json.bak
+*.tmp

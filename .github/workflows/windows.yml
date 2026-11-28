@@ -1,0 +1,27 @@
+name: Windows build and tests
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: windows-2022
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build
+        shell: pwsh
+        run: ./build.ps1 -Destination "$pwd/portable"
+      - name: Run tests
+        shell: pwsh
+        run: |
+          $env:NEXA_DATA_HOME = "$pwd/test-data"
+          New-Item -ItemType Directory -Force verification | Out-Null
+          $result = Join-Path $pwd 'verification/tests.txt'
+          $p = Start-Process ./portable/NEXA.exe -ArgumentList @('--test',('"'+$result+'"')) -PassThru -Wait
+          if ($p.ExitCode -ne 0) { throw 'Tests failed' }
+      - uses: actions/upload-artifact@v4
+        with:
+          name: NEXA-windows-x64-preview
+          path: |
+            portable/NEXA.exe
+            NEXA-Setup-x64.exe
+            verification/*.txt

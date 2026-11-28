@@ -1,0 +1,267 @@
+﻿{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "NEXA configuration v4",
+  "type": "object",
+  "required": [
+    "SchemaVersion",
+    "Trigger",
+    "Theme",
+    "DeadZone",
+    "OuterRadius",
+    "TapMilliseconds",
+    "TapDistance",
+    "BlockFullscreen",
+    "Disabled",
+    "Apps"
+  ],
+  "properties": {
+    "SchemaVersion": {
+      "const": 4
+    },
+    "Trigger": {
+      "type": "string",
+      "enum": [
+        "XButton1",
+        "XButton2",
+        "Middle",
+        "F8"
+      ]
+    },
+    "Theme": {
+      "type": "string",
+      "enum": [
+        "dark",
+        "light"
+      ]
+    },
+    "DeadZone": {
+      "type": "integer",
+      "minimum": 10,
+      "maximum": 599
+    },
+    "OuterRadius": {
+      "type": "integer",
+      "minimum": 20,
+      "maximum": 600
+    },
+    "TapMilliseconds": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 1000
+    },
+    "TapDistance": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 30
+    },
+    "BlockFullscreen": {
+      "type": "boolean"
+    },
+    "Disabled": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "Apps": {
+      "type": "array",
+      "minItems": 8,
+      "maxItems": 8,
+      "items": {
+        "type": "object",
+        "required": [
+          "Name",
+          "Path"
+        ],
+        "properties": {
+          "Name": {
+            "type": "string",
+            "minLength": 0
+          },
+          "Path": {
+            "type": "string",
+            "minLength": 0
+          },
+          "Arguments": {
+            "type": "string"
+          },
+          "ActionType": {
+            "type": "string",
+            "enum": [
+              "launch",
+              "file",
+              "folder",
+              "url",
+              "function",
+              "none",
+              "hotkey",
+              "workflow"
+            ],
+            "default": "launch"
+          },
+          "IconId": {
+            "type": "string",
+            "default": "auto",
+            "description": "auto, native, or a catalog.json Id"
+          },
+          "ExecutablePath": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Optional executable hint from installed-app selection for icon matching and window activation."
+          },
+          "Extensions": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "maxItems": 6,
+            "items": {
+              "type": "object",
+              "required": [
+                "Name",
+                "Path"
+              ],
+              "properties": {
+                "Name": {
+                  "type": "string",
+                  "minLength": 0
+                },
+                "Path": {
+                  "type": "string",
+                  "minLength": 0
+                },
+                "Arguments": {
+                  "type": "string"
+                },
+                "ActionType": {
+                  "type": "string",
+                  "enum": [
+                    "launch",
+                    "file",
+                    "folder",
+                    "url",
+                    "function",
+                    "none",
+                    "hotkey",
+                    "workflow"
+                  ],
+                  "default": "launch"
+                },
+                "IconId": {
+                  "type": "string",
+                  "default": "auto",
+                  "description": "auto, native, or a catalog.json Id"
+                },
+                "ExecutablePath": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "Optional executable hint from installed-app selection for icon matching and window activation."
+                },
+                "Extensions": {
+                  "type": "null"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "FollowSystemTheme": {
+      "type": "boolean",
+      "default": true
+    },
+    "FrostedGlass": {
+      "type": "boolean",
+      "default": true
+    },
+    "Animations": {
+      "type": "boolean",
+      "default": true
+    },
+    "Contexts": {
+      "type": "object",
+      "properties": {
+        "Enabled": {
+          "type": "boolean",
+          "default": true
+        },
+        "MemoryEnabled": {
+          "type": "boolean",
+          "default": true
+        },
+        "Pinned": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          }
+        },
+        "Outer": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "array",
+            "minItems": 3,
+            "maxItems": 3,
+            "uniqueItems": true,
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "MoreApps": {
+      "$ref": "#/properties/Apps"
+    },
+    "Interaction": {
+      "type": "object",
+      "properties": {
+        "LongHoldMore": {
+          "type": "boolean",
+          "default": false
+        },
+        "FixedDirections": {
+          "type": "boolean",
+          "default": false
+        },
+        "HoldMilliseconds": {
+          "type": "integer",
+          "minimum": 350,
+          "maximum": 2000,
+          "default": 650
+        }
+      }
+    },
+    "ShowCenterText": {
+      "type": "boolean",
+      "default": true,
+      "description": "Show center hints and selected/context action name; does not change action execution."
+    },
+    "ExtensionMenu": {
+      "type": "object",
+      "properties": {
+        "Enabled": {
+          "type": "boolean",
+          "default": true
+        },
+        "DwellMilliseconds": {
+          "type": "integer",
+          "minimum": 250,
+          "maximum": 1500,
+          "default": 500
+        }
+      }
+    },
+    "AutoGameMode": {
+      "type": "boolean",
+      "default": true
+    },
+    "IconPackRevision": {
+      "type": "string",
+      "default": ""
+    }
+  }
+}
