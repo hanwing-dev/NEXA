@@ -1,18 +1,27 @@
 # NEXA
 
+[⬇ 下载 NEXA](https://github.com/hanwing-dev/NEXA/releases/latest)　|　[🍎 下载苹果图标工具](https://github.com/hanwing-dev/NEXA-icons-apple/releases/latest/download/NEXA-Apple-Icon-Downloader.zip)
+
 **Intention is the interface.** 面向 Windows 11 x64 的本地圆盘启动器。
 
 > 开发预览版。尚未完成全部硬件兼容性与性能验收，未进行代码签名。
 
 按住鼠标后退侧键呼出，滑向目标后松开执行。短按保留原按键功能。支持应用/窗口切换、情境与动作记忆、软件二级菜单、通过 NEXA 执行的动作录制、系统截图和录屏入口，以及自动游戏保护。
 
-## 默认系统图标，可自行导入图标包
+## 想用苹果图标？从这里开始
 
-本仓库和构建产物**不包含苹果或其他第三方应用图片素材**。默认读取 Windows 应用自身的系统图标，功能使用系统字体符号。
+NEXA 默认使用 Windows 系统图标。想换成苹果风格，请先下载独立的图标下载工具：
 
-设置 → 圆盘内容 → 选择图标 → 导入图标包，可安装本地 ZIP 图标包。导入后保存设置，圆盘会刷新。找不到对应图标时保留系统图标。
+### [🍎 点击下载苹果图标工具（Windows）](https://github.com/hanwing-dev/NEXA-icons-apple/releases/latest/download/NEXA-Apple-Icon-Downloader.zip)
 
-[图标包格式](docs/ICON-PACKS.md) · [独立苹果图标包清单与工具](https://github.com/hanwing-dev/NEXA-icons-apple)
+1. 下载并解压工具 ZIP，双击 **`Start-Download.cmd`**，不需要安装 Python。
+2. 等待下载完成，在自动打开的文件夹中找到 **`NEXA-Apple-Icons.zip`**，这个文件**不用解压**。
+3. 打开 NEXA：**设置 → 圆盘内容 → 选择图标 → 导入图标包**，选择上面的 ZIP。
+4. 点击 **保存设置**。已匹配的应用会使用图标包里的图标，未匹配的保留系统图标；也可手动选图标。
+
+> 上面的链接下载的是**下载工具**。苹果图片会在运行工具后从原始来源下载；主程序和此仓库不包含这些图片。部分来源不可用时会生成可用部分并报告失败项。工具代码的 MIT 许可证不适用于图标素材。
+
+[图标包工具仓库与说明](https://github.com/hanwing-dev/NEXA-icons-apple) · [自定义图标包格式](docs/ICON-PACKS.md)
 
 ## 构建
 
